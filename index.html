@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Loving Homes - Full Website</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav>
+    <h1>Loving Homes</h1>
+    <span class="menu-toggle">☰</span>
+    <ul>
+        <li onclick="showSection('home')">Home</li>
+        <li onclick="showSection('about')">About Us</li>
+        <li onclick="showSection('services')">Services</li>
+        <li onclick="showSection('packages')">Packages</li>
+        <li onclick="showSection('booking')">Booking</li>
+        <li onclick="showSection('contact')">Contact</li>
+    </ul>
+</nav>
+
+<!-- Home -->
+<section id="home">
+    <h2>Welcome to Loving Homes</h2>
+    <p>Premium pet care services in Hong Kong. Safe stays, fun activities, and veterinary support for your beloved pets.</p>
+</section>
+
+<!-- About Us -->
+<section id="about">
+    <h2>About Us</h2>
+    <p>Loving Homes, Our hotel is designed exclusively for dogs, providing a safe, secure, and comfortable environment where your furry friends can feel right at home. Every detail of our facility is carefully planned to ensure cleanliness, hygiene, and a stress-free stay for all our canine guests. We offer cozy resting areas, fun play zones, and attentive staff who dedicate themselves to the care and well-being of each dog. Whether your dog is staying for a short visit or an extended stay, our hotel guarantees a happy, healthy, and pampered experience for every four-legged guest.</p>
+    <div class="about-video">
+        <video controls>
+            <source src="assets/vid.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+</section>
+
+<!-- Services -->
+<section id="services">
+    <h2>Our Services</h2>
+    <div class="service-cards">
+        <div class="card"><h3>Classic Grooming</h3><p>Price: $40 /hour</p></div>
+        <div class="card"><h3>Premium Grooming</h3><p>Price: $70 /hour</p></div>
+        <div class="card"><h3>Play Session</h3><p>Price: $25 /hour</p></div>
+        <div class="card"><h3>Day Care</h3><p>Price: $35 /day</p></div>
+        <div class="card"><h3>Veterinary Check</h3><p>Price: $50 /visit</p></div>
+    </div>
+
+    <div class="service-details">
+        <h3>Detailed Pricing & Services</h3>
+        <table class="service-details-table">
+            <thead>
+                <tr>
+                    <th>Service Category</th>
+                    <th>Package / Service</th>
+                    <th>Price</th>
+                    <th>Description</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td>Accommodation</td>
+                    <td>Premium Package</td>
+                    <td>$150 / season</td>
+                    <td>Four daily activities, private green space, daily updates, rewards included</td>
+                </tr>
+                <tr>
+                    <td>Accommodation</td>
+                    <td>Classic Package</td>
+                    <td>$100 / season</td>
+                    <td>Three daily activities, indoor play area, grooming session included</td>
+                </tr>
+                <tr>
+                    <td>Accommodation</td>
+                    <td>Day Care Package</td>
+                    <td>$60 / day</td>
+                    <td>Two daily activities, outdoor play area, agility course, sand pit</td>
+                </tr>
+                <tr>
+                    <td>Add-on Services</td>
+                    <td>Classic Grooming</td>
+                    <td>$40 / hour</td>
+                    <td>Standard grooming services to keep your dog clean and healthy</td>
+                </tr>
+                <tr>
+                    <td>Add-on Services</td>
+                    <td>Premium Grooming</td>
+                    <td>$70 / hour</td>
+                    <td>Advanced grooming and pampering with spa options</td>
+                </tr>
+                <tr>
+                    <td>Add-on Services</td>
+                    <td>Play Session</td>
+                    <td>$25 / hour</td>
+                    <td>Fun and interactive play sessions for mental and physical activity</td>
+                </tr>
+                <tr>
+                    <td>Add-on Services</td>
+                    <td>Veterinary Check</td>
+                    <td>$50 / visit</td>
+                    <td>Professional health check-ups and basic care</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+
+    <p class="offers">Special Offer: Book 3 sessions and get 1 free grooming session! Additional discounts available for premium packages.</p>
+</section>
+
+<!-- Packages -->
+<section id="packages">
+    <h2>Our Packages</h2>
+    <div class="package-cards">
+        <div class="package-card">
+            <img src="assets/pexels-fotios-photos-1849974.jpg" alt="Premium Package">
+            <h3>Premium</h3>
+            <p>Price: $150 /season. Four daily activities, private green space, daily updates, rewards included.</p>
+        </div>
+        <div class="package-card">
+            <img src="assets/doc.jpg" alt="Classic Package">
+            <h3>Classic</h3>
+            <p>Price: $100 /season. Three daily activities, indoor play area, grooming session included.</p>
+        </div>
+        <div class="package-card">
+            <img src="assets/photo-dog.avif" alt="Day Care Package">
+            <h3>Day Care</h3>
+            <p>Price: $60 /day. Two daily activities, outdoor play area, agility course, sand pit.</p>
+        </div>
+    </div>
+    <div class="packages-video">
+        <video controls>
+            <source src="assets/vid2.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+        </video>
+    </div>
+</section>
+
+<!-- Booking Page -->
+<section id="booking">
+    <h2>Book a Service</h2>
+    <form>
+        <input type="text" placeholder="Full Name" required>
+        <input type="email" placeholder="Email Address" required>
+        <select required>
+            <option value="">Select Service</option>
+            <option value="classic">Classic Grooming</option>
+            <option value="premium">Premium Grooming</option>
+            <option value="play">Play Session</option>
+            <option value="daycare">Day Care</option>
+            <option value="vet">Veterinary Check</option>
+        </select>
+        <input type="date" required>
+        <textarea placeholder="Additional Notes" rows="4"></textarea>
+        <button type="submit">Confirm Booking</button>
+    </form>
+</section>
+
+<!-- Contact -->
+<section id="contact">
+    <h2 style="text-align:center;">Contact Us</h2>
+    <div class="contact-icons" style="justify-content:center;">
+        <div title="Dogs">🐶</div>
+    </div>
+    <form style="display:flex; flex-direction:column; align-items:center; gap:15px;">
+        <input type="text" placeholder="Name" required>
+        <input type="email" placeholder="Email" required>
+        <textarea placeholder="Your Message" rows="5" required></textarea>
+        <button type="submit">Send Message</button>
+    </form>
+</section>
+
+<!-- Footer -->
+<footer>
+    <p>&copy; 2026 Loving Homes – All Rights Reserved</p>
+</footer>
+
+<!-- Fixed Logo -->
+<img src="assets/logo.png" id="logo" alt="Loving Homes Logo">
+
+<!-- Audio Elements -->
+<audio id="bookingSound" src="assets/Booking.s.mp3"></audio>
+<audio id="contactSound" src="assets/Contact.s.mp3"></audio>
+
+<script src="script.js"></script>
+<!-- Quick Help Button & Menu -->
+<div id="quickHelpContainer">
+    <!-- Button next to the speaker icon -->
+    <button id="helpBtn">
+        💡
+    </button>
+
+    <!-- Pop-up Menu -->
+    <div id="helpMenu">
+        <h3>Quick Guidance</h3>
+        <ul>
+            <li><strong>Pet Care Tips:</strong> Encourage regular feeding and safe playtime.</li>
+            <li><strong>Boarding Info:</strong> Drop-off essentials and cozy spaces for your pets.</li>
+            <li><strong>Payment Help:</strong> Double-check your payment info or contact support.</li>
+        </ul>
+        <p class="helpCTA">Need more guidance? Our support is here for you</p>
+        <button id="contactBtnMenu">Go to Contact</button>
+        <span id="closeHelpMenu">&times;</span>
+    </div>
+</div>
+</body>
+</html>
